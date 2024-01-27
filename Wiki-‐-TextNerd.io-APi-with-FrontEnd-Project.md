@@ -6,3 +6,5 @@ TextNerd.io stands out as a high-performance text conversion application, integr
 The frontend, crafted with Vue.js, is hosted on Azure's Static Web App service, ensuring global availability. Central to its design is security - all connections are HTTPS-secured, including API keys for restricted access. The API, offered through RapidAPI on a freemium model, allows subscribers and frontend users seamless, secure interactions.
 
 In essence, TextNerd.io is a professionally designed, secure, and user-centric web application, ideal for those seeking a reliable and scalable text conversion solution.
+
+![textnerd io drawio](https://github.com/mb-infrasyst/api-textnerd/assets/45152194/e5743211-f710-4df7-9a71-53a53b3045c7)
