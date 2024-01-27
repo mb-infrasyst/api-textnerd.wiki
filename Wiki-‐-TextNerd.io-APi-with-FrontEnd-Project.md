@@ -13,6 +13,9 @@ In essence, TextNerd.io is a professionally designed, secure, and user-centric w
 
 ![image](https://github.com/mb-infrasyst/api-textnerd/assets/45152194/7c72ed2d-00e4-4393-8d49-859c675ba4fd)
 
+![image](https://github.com/mb-infrasyst/api-textnerd/assets/45152194/70098cd6-f191-43dc-a834-d94b2bd0a008)
+
+![image](https://github.com/mb-infrasyst/api-textnerd/assets/45152194/38900a51-cfaa-4700-acc1-1bfacdddd2f2)
 
 
 
