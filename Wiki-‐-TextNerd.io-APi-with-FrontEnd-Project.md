@@ -8,3 +8,6 @@ The frontend, crafted with Vue.js, is hosted on Azure's Static Web App service, 
 In essence, TextNerd.io is a professionally designed, secure, and user-centric web application, ideal for those seeking a reliable and scalable text conversion solution.
 
 ![textnerd io drawio](https://github.com/mb-infrasyst/api-textnerd/assets/45152194/e5743211-f710-4df7-9a71-53a53b3045c7)
+
+![image](https://github.com/mb-infrasyst/api-textnerd/assets/45152194/48f2709c-3fe1-4334-a9bf-146a7511921b)
+
