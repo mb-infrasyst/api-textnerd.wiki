@@ -1,1 +1,8 @@
-Welcome to the api-textnerd wiki!
+### Welcome to the api-textnerd wiki!
+
+Introduction: <br>
+TextNerd.io stands out as a high-performance text conversion application, integrating modern technologies with best DevOps practices. Developed with Express.js for a dynamic API backend, it's deployed via Visual Studio Code to GitHub, and further to Heroku for reliable hosting. The app is rigorously secured, scanning for vulnerabilities with GitHub's CodeQL and secret scanning tools.
+
+The frontend, crafted with Vue.js, is hosted on Azure's Static Web App service, ensuring global availability. Central to its design is security - all connections are HTTPS-secured, including API keys for restricted access. The API, offered through RapidAPI on a freemium model, allows subscribers and frontend users seamless, secure interactions.
+
+In essence, TextNerd.io is a professionally designed, secure, and user-centric web application, ideal for those seeking a reliable and scalable text conversion solution.
