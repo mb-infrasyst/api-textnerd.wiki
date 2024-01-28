@@ -9,8 +9,8 @@ In essence, TextNerd.io is a professionally designed, secure, and user-centric w
 
 ![textnerd io drawio](https://github.com/mb-infrasyst/api-textnerd/assets/45152194/e5743211-f710-4df7-9a71-53a53b3045c7)
 
-Step 1: Vue.js Code Push to GitHub
-Title: Deployment Kickoff
+Step 1: Vue.js Code Push to GitHub <br>
+Title: Deployment Kickoff <br>
 Description: I initiate the deployment by pushing the latest Vue.js code changes to the GitHub repository. This repository utilizes GitHub Secrets to ensure that API keys and sensitive data remain secure.
 ![image](https://github.com/mb-infrasyst/api-textnerd/assets/45152194/48f2709c-3fe1-4334-a9bf-146a7511921b)
 
