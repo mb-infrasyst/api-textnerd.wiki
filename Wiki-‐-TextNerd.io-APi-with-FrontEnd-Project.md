@@ -16,7 +16,7 @@ Description: I start by updating the Express.js code for the API backend, ensuri
 
 Step 2: Express.js Continuous Integration with GitHub Actions<br>
 Title: Automating Express.js Deployment<br>
-Description: After pushing the code, GitHub Actions for the Express.js repository are triggered. These actions automate the testing and build processes, ensuring the code is ready for deployment to the production environment.<br
+Description: After pushing the code, GitHub Actions for the Express.js repository are triggered. These actions automate the testing and build processes, ensuring the code is ready for deployment to the production environment.<br>
 ![image](https://github.com/mb-infrasyst/api-textnerd/assets/45152194/7c72ed2d-00e4-4393-8d49-859c675ba4fd)
 
 Step 3: Deploying Express.js API to Heroku<br>
