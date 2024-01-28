@@ -19,7 +19,7 @@ Description: I initiate the deployment by pushing the latest Vue.js code changes
 ![image](https://github.com/mb-infrasyst/api-textnerd/assets/45152194/70098cd6-f191-43dc-a834-d94b2bd0a008)
 
 ![image](https://github.com/mb-infrasyst/api-textnerd/assets/45152194/38900a51-cfaa-4700-acc1-1bfacdddd2f2)
-
+x
 ![image](https://github.com/mb-infrasyst/api-textnerd/assets/45152194/113e546b-32ea-4948-b380-22e2e60a2a15)
 
 ![image](https://github.com/mb-infrasyst/api-textnerd/assets/45152194/1198cc12-91a9-4481-98ab-e6136d9b7652)
