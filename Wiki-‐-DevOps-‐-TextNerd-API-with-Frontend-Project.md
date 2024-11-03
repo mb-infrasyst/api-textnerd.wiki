@@ -50,5 +50,5 @@ Description: Finally, users can access the TextNerd web application securely thr
 ![image](https://github.com/mb-infrasyst/api-textnerd/assets/45152194/9f56cd3a-e370-4f4d-8c23-0cf2661b25b1)
 
 Conclusion:<br>
-In conclusion, the deployment of TextNerd.io illustrates a meticulous and secure workflow that bridges the latest in DevOps practices with cloud-based hosting solutions. Each step, from code updates to live deployment, has been carefully executed to ensure the integrity, security, and performance of the service. TextNerd.io stands as a testament to the synergy between modern web application development and DevOps excellence.
+In conclusion, the deployment of TextNerd.io illustrates a meticulous and secure workflow that bridges the latest in DevOps practices with cloud-based hosting solutions. Each step, from code updates to live deployment, has been carefully executed to ensure the integrity, security, and performance of the service. TextNerd stands as a testament to the synergy between modern web application development and DevOps excellence.
 
