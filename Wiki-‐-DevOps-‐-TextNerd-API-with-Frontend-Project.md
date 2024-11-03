@@ -5,7 +5,7 @@ TextNerd stands out as a high-performance text conversion application, integrati
 
 The frontend, crafted with Vue.js, is hosted on Azure's Static Web App service, ensuring global availability. Central to its design is security - all connections are HTTPS-secured, including API keys for restricted access. The API, offered through RapidAPI on a freemium model, allows subscribers and frontend users seamless, secure interactions.
 
-In essence, TextNerd.io is a professionally designed, secure, and user-centric web application, ideal for those seeking a reliable and scalable text conversion solution.
+In essence, TextNerd is a professionally designed, secure, and user-centric web application, ideal for those seeking a reliable and scalable text conversion solution.
 
 ![textnerd drawio](https://github.com/user-attachments/assets/eb2fca39-293d-40aa-ad0a-c9edf0cf1112)
 
@@ -44,9 +44,9 @@ Title: Frontend Hosting and Deployment<br>
 Description: The Vue.js frontend is then automatically deployed to the Azure Static Web App service. This service provides a secure, scalable, and globally-distributed hosting solution for the frontend, ensuring it remains accessible and resilient.<br>
 ![image](https://github.com/mb-infrasyst/api-textnerd/assets/45152194/1198cc12-91a9-4481-98ab-e6136d9b7652)
 
-Step 8: Accessing TextNerd.io via Secure Web Page<br>
+Step 8: Accessing TextNerd via Secure Web Page<br>
 Title: Secure and Reliable Text Conversion Service<br>
-Description: Finally, users can access the TextNerd.io web application securely through the HTTPS-enabled site https://textnerd.infrasysttech.com Here, they benefit from the robust backend and frontend infrastructure, enjoying a seamless text conversion experience.<br>
+Description: Finally, users can access the TextNerd web application securely through the HTTPS-enabled site https://textnerd.infrasysttech.com Here, they benefit from the robust backend and frontend infrastructure, enjoying a seamless text conversion experience.<br>
 ![image](https://github.com/mb-infrasyst/api-textnerd/assets/45152194/9f56cd3a-e370-4f4d-8c23-0cf2661b25b1)
 
 Conclusion:<br>
